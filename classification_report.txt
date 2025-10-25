@@ -1,0 +1,13 @@
+                     precision    recall  f1-score   support
+
+Insufficient_Weight       0.88      0.96      0.92        53
+      Normal_Weight       0.71      0.61      0.66        57
+     Obesity_Type_I       0.74      0.80      0.77        70
+    Obesity_Type_II       0.88      0.98      0.93        60
+   Obesity_Type_III       0.98      0.98      0.98        65
+ Overweight_Level_I       0.66      0.71      0.68        55
+Overweight_Level_II       0.64      0.48      0.55        58
+
+           accuracy                           0.79       418
+          macro avg       0.78      0.79      0.78       418
+       weighted avg       0.79      0.79      0.79       418

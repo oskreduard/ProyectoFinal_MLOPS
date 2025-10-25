@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Oskreduard/Documents/U.%20EAN/Maestria%20en%20Ciencia%20de%20Datos/ML-Ops%20y%20Anal%C3%ADtica%20en%20la%20Nube/ProyectoFinal/ProyectoFinal_MLOPS/mlartifacts/c1405587e54d4e65a55f2369a887ceaa/artifacts
+end_time: 1761400436103
+entry_point_name: ''
+experiment_id: '349922174052069927'
+lifecycle_stage: active
+run_id: c1405587e54d4e65a55f2369a887ceaa
+run_name: logreg_ovr_C=1.0_max_iter=1000_penalty=l2_solver=saga
+run_uuid: c1405587e54d4e65a55f2369a887ceaa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761400430454
+status: 3
+tags: []
+user_id: Oskreduard
